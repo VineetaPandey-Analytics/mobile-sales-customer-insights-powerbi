@@ -18,8 +18,10 @@ Interactive Power BI dashboard analyzing mobile sales performance, monthly deman
 
 * **Tool:** Microsoft Power BI Desktop
 * **Repository Contents:**
-  * `.pbix` report file
-  * Exported dashboard `.pdf`
+  * `Mobile Sales Dashboard.pbix` – Power BI report file
+  * `Mobile Sales Dashboard.pdf` – Exported static report
+  * `Mobile Sales Data.xlsx` – Source dataset
+  * `README.md` – Project documentation and key insights
 
 ## Notes & Transparency
 
